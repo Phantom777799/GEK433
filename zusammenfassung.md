@@ -1,4 +1,4 @@
-# Zusammenfassung: Git Grundlagen
+Zusammenfassung GIT
 
-## 1. Was ist Git?
-Git ist ein verteiltes Versionskontrollsystem.
+## 1. Was ist GIT?
+Git ist ein verteilendes Versionskontrollsystem
